@@ -1,16 +1,31 @@
-## Hi there 👋
+# Dmitrii Kalinin
 
-<!--
-**ddddr89/ddddr89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Developer | AI Agents | Automation | Python & FastAPI**
 
-Here are some ideas to get you started:
+I build practical AI-powered applications and automation workflows — from prototype to deployed service. My focus is on reliable integrations, transparent testing, and systems that solve real operational problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected work
+
+**[Support-to-Sale AI](https://github.com/ddddr89/iikuznitsa-support-to-sale-public)** — AI-assisted product support and sales workflow developed for the *ИИКузница* hackathon (Softline, November 2026). The project includes product search, a customer chat, inquiry processing, a manager interface and commercial-offer generation. The technical evaluation scored **97.5/100**. [Public project repository](https://github.com/ddddr89/iikuznitsa-support-to-sale-public).
+
+**Three Weeks / «Больше не нужно»** — an AI-assisted habit-support project. Work includes a conversational agent, knowledge-base integration, multilingual behavior, safety scenarios and end-to-end testing. The production implementation is kept in private repositories.
+
+**Content automation** — separate workflows for planning, reviewing and scheduling content across messaging and social platforms. These operational repositories remain private.
+
+### Tools & technologies
+
+- **Development:** Python, FastAPI, SQL, REST APIs, Git, GitHub
+- **AI & automation:** LLM APIs, prompt engineering, AI agents, n8n
+- **Infrastructure:** Linux, Docker, VPS deployment
+- **Product delivery:** Web interfaces, workflow design, integration testing
+
+### Working approach
+
+- Build and verify with real-world test scenarios, not only simulated examples.
+- Maintain Git history and clear release boundaries.
+- Keep secrets, credentials and client data out of public repositories.
+- Explain technical decisions in terms of user and business outcomes.
+
+**Open to collaboration on AI applications, agent workflows and business automation.**
+
+*More project case studies and portfolio materials are being prepared.*
