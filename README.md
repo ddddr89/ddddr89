@@ -8,7 +8,9 @@ I build practical AI-powered applications and automation workflows — from prot
 
 **[Support-to-Sale AI](https://github.com/ddddr89/iikuznitsa-support-to-sale-public)** — AI-assisted product support and sales workflow developed for the *ИИКузница* hackathon (Softline, November 2026). The project includes product search, a customer chat, inquiry processing, a manager interface and commercial-offer generation. The technical evaluation scored **97.5/100**. [Public project repository](https://github.com/ddddr89/iikuznitsa-support-to-sale-public).
 
-**You Don’t Need It Anymore — Three Weeks** — an AI-assisted habit-support project built within the *You Don’t Need It Anymore* ecosystem. Work includes a conversational agent, knowledge-base integration, multilingual behavior, safety scenarios and end-to-end testing. The production implementation is kept in private repositories.
+**[You Don’t Need It Anymore](https://bolshenenugno.ru/en/#top) — Three Weeks** — an AI-assisted habit-support project within the *You Don’t Need It Anymore* ecosystem. The project includes a multilingual conversational agent, knowledge-base integration, safety mechanisms and end-to-end testing. The production implementation remains in private repositories.
+
+**Project website:** [bolshenenugno.ru](https://bolshenenugno.ru/) · [English version](https://bolshenenugno.ru/en/#top).
 
 **Content automation** — separate workflows for planning, reviewing and scheduling content across messaging and social platforms. These operational repositories remain private.
 
