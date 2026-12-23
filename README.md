@@ -6,21 +6,23 @@ I build practical AI-powered applications and automation workflows — from prot
 
 ### Selected projects
 
-#### AI agents
-
-**[You Don’t Need It Anymore](https://bolshenenugno.ru/en/#top) — Three Weeks** — a multilingual AI-powered habit-support assistant, incorporating knowledge-base retrieval, contextual support, safety controls and end-to-end testing. [Project website](https://bolshenenugno.ru/) · [English website](https://bolshenenugno.ru/en/#top). The implementation is private.
+#### 1. Support-to-Sale AI — hackathon project
 
 **[Support-to-Sale AI](https://github.com/ddddr89/iikuznitsa-support-to-sale-public)** — an AI-assisted customer support and sales workflow developed for the *IIKuznitsa* hackathon (Softline, November 2026). Features include catalog search, customer chat, inquiry processing, a manager interface and commercial-offer generation. Technical evaluation: **97.5/100**. [Public case repository](https://github.com/ddddr89/iikuznitsa-support-to-sale-public).
 
+#### 2. You Don’t Need It Anymore — AI product ecosystem
+
+**[You Don’t Need It Anymore](https://bolshenenugno.ru/en/#top)** — an ecosystem combining an AI-assisted support product with content-production and publishing workflows.
+
+- **Three Weeks** — a multilingual conversational habit-support agent incorporating knowledge-base retrieval, contextual support, safety controls and end-to-end testing.
+- **BN Content Engine** — a content workflow driven by a master editorial plan, with drafting, human approval, scheduling and distribution to Telegram, VK and MAX.
+- **Quiet Stories Engine** — a dedicated visual-content workflow for generating creative assets, managing approvals and maintaining a publication queue.
+
+**Website:** [bolshenenugno.ru](https://bolshenenugno.ru/) · [English version](https://bolshenenugno.ru/en/#top). The implementation repositories remain private.
+
+#### 3. Other AI and automation projects
+
 **AI Hunter** — a job-monitoring agent using RSS sources to collect and organize relevant opportunities. An internal project; implementation details are not public.
-
-#### Content systems
-
-**BN Content Engine** — an operational content workflow driven by a master editorial plan, with drafting, human approval, scheduling and distribution to Telegram, VK and MAX.
-
-**Quiet Stories Engine** — a separate visual-content workflow for generating creative assets, managing approvals and maintaining a publication queue.
-
-#### Business and technical automation
 
 **Warehouse Telegram Bot** — a client-facing workflow for warehouse operations delivered through a Telegram interface. Presented in anonymized form.
 
